@@ -247,3 +247,5 @@ if __name__ == "__main__":
     ai_correct_color_rate = correct_color/trials
     ai_correct_suit_rate = correct_suit/trials
     print(f"AI correct color rate: {ai_correct_color_rate} \nAI correct suit rate: {ai_correct_suit_rate}")
+
+# test continuation...
